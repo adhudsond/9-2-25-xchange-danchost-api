@@ -1,0 +1,299 @@
+{
+	"info": {
+		"_postman_id": "e96f7ad1-16c2-46c8-9ec0-97f688461f2b",
+		"name": "Expresso",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49086490",
+		"_collection_link": "https://nsmith-11ecaf66-1114959.postman.co/workspace/nsmith-11ecaf66's-Workspace~379c1971-e4f8-4c87-8ce5-c1295d897120/collection/49086490-e96f7ad1-16c2-46c8-9ec0-97f688461f2b?action=share&source=collection_link&creator=49086490"
+	},
+	"item": [
+		{
+			"name": "Vendors",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"TechSupply Co.\",\n    \"address\": {\n        \"street\": \"123 Innovation Blvd\",\n        \"unit\": \"Suite 200\",\n        \"city\": \"Indianapolis\",\n        \"state\": \"IN\",\n        \"zip\": \"46204\"\n    },\n    \"contact\": {\n        \"name\": \"Sarah Johnson\",\n        \"phone\": \"317-555-4821\",\n        \"email\": \"sarah.johnson@techsupplyco.com\",\n        \"title\": \"Sales Manager\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/vendors",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"vendors"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Customers",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n        \"active\": true,\n        \"name\": \"Anthony Hudson\",\n        \"firstname\": \"Anthony\",\n        \"lastname\": \"Hudson\",\n        \"email\": \"anthony.hudson@example.com\",\n        \"lifetime_spent\": 0.0\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/customers",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"customers"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Drinks",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"active\": true,\n    \"description\": \"Healthy\",\n    \"list_of_ingredients\": [\n        {\"name\": \"sugar\", \"amount\": 5, \"unit\": 0.25},\n        {\"name\": \"water\", \"amount\": 6, \"unit\": 0.30}\n    ],\n    \"name\": \"latte\",\n    \"type\": \"coffee\",\n    \"production_cost\": 3.95,\n    \"markup_percentage\": 0.45\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/drinks",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"drinks"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Promo Codes",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/promocodes",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"promocodes"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Ingredients",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"active\": true,\n    \"name\": \"Whole Milk\",\n    \"purchasing_cost\": 3.25,\n    \"unit_amount\": 1.0,\n    \"unit_of_measure\": \"liter\",\n    \"allergens\": [\"milk\"]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/ingredients",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"ingredients"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Purchases",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n        \"customer_id\": 123,\n        \"promo_code_id\": 45,\n        \"products\": [\n            {\"id\": 1, \"amount\": 3.5},\n            {\"id\": 2, \"amount\": 1.0},\n            {\"id\": 3, \"amount\": 2.25}\n        ],\n        \"payment_method\": \"credit_card\"\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/purchases",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"purchases"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Products",
+			"item": [
+				{
+					"name": "POST 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Organic Honey\",\n    \"type\": \"food\",\n    \"active\": true,\n    \"purchasing_cost\": 12.5,\n    \"vendor_id\": 1,\n    \"allergen_list\": [\"honey\"],\n    \"markup_percentage\": 25.0\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/products/",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"products",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Gift Cards",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"code\": \"ABC123\",\r\n    \"active\": true,\r\n    \"purchase_date\": \"2025-11-03\",\r\n    \"initial_balance\": 1000.00,\r\n    \"remaining_balance\": 750.50\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8000/giftcards",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"giftcards"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "host",
+			"value": ""
+		},
+		{
+			"key": "port",
+			"value": ""
+		},
+		{
+			"key": "baseUrl",
+			"value": ""
+		}
+	]
+}

@@ -1,0 +1,26 @@
+/* src/styles/Navigation.css */
+.nav {
+    background-color: var(--primary-dark);
+    padding: 0.5rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-content a {
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-content a:hover,
+.nav-content a.active {
+    background-color: var(--primary-light);
+}

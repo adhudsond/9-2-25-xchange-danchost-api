@@ -1,0 +1,22 @@
+/* src/styles/Page.css */
+.domain-section {
+    background-color: var(--bg-white);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.domain-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border);
+}
+
+.domain-header h2 {
+    color: var(--primary);
+    font-size: 1.5rem;
+}

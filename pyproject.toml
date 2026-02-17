@@ -1,0 +1,45 @@
+[tool.poetry]
+name = "fastapi-starter"
+version = "0.1.0"
+description = "Minimal FastAPI + SQLAlchemy + Alembic starter for teaching (uses a local Postgres on port 5432)"
+authors = ["Your Team <dev@example.com>"]
+packages = [
+    { include = "app" }
+]
+
+[tool.poetry.dependencies]
+# Supported Python versions: >=3.11,<3.13 to avoid picking Python 3.13 where some dev deps
+# (like pytest-asyncio) may not have published compatible builds yet.
+python = ">=3.11,<3.13"
+fastapi = "^0.100"
+uvicorn = {extras = ["standard"], version = "^0.22"}
+sqlalchemy = "^2.0"
+asyncpg = "^0.27"
+alembic = "^1.13"
+pydantic = "^2.5"
+pydantic-settings = "^2.11.0"
+psycopg2-binary = "^2.9.11"
+pytest-cov = "^7.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+pytest-asyncio = "^0.23"
+httpx = "^0.24"
+pytest-cov = "^7.0.0"
+pytest-anyio = "^0.0.0"
+
+
+[build-system]
+requires = ["poetry-core>=1.5.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q --tb=short"
+testpaths = ["tests"] 
+
+[tool.poetry.scripts]
+main = "app.main:main"
+dev = "app.main:dev"
+test = "app.main:test"
+test_cov = "app.main:test_cov"
